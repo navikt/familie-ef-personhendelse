@@ -7,6 +7,7 @@ import no.nav.person.pdl.leesah.Personhendelse
 import org.apache.kafka.clients.consumer.ConsumerConfig
 import org.apache.kafka.common.serialization.StringDeserializer
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty
+import org.springframework.boot.kafka.autoconfigure.KafkaConfigBuilder
 import org.springframework.boot.kafka.autoconfigure.KafkaProperties
 import org.springframework.context.annotation.Bean
 import org.springframework.context.annotation.Configuration
@@ -26,7 +27,7 @@ class KafkaConfig {
     ): ConcurrentKafkaListenerContainerFactory<Long, Personhendelse> =
         ConcurrentKafkaListenerContainerFactory<Long, Personhendelse>().apply {
             containerProperties.ackMode = AckMode.MANUAL_IMMEDIATE
-            val props = fellesProperties(properties.buildConsumerProperties())
+            val props = fellesProperties(KafkaConfigBuilder.of(properties).consumer().build())
             props[KafkaAvroDeserializerConfig.SPECIFIC_AVRO_READER_CONFIG] = true
             props[ConsumerConfig.VALUE_DESERIALIZER_CLASS_CONFIG] = KafkaAvroDeserializer::class.java
             val consumerFactory = DefaultKafkaConsumerFactory<Long, Personhendelse>(props)
@@ -42,7 +43,7 @@ class KafkaConfig {
     ): ConcurrentKafkaListenerContainerFactory<String, String> =
         ConcurrentKafkaListenerContainerFactory<String, String>().apply {
             containerProperties.ackMode = AckMode.MANUAL_IMMEDIATE
-            val props = fellesProperties(properties.buildConsumerProperties())
+            val props = fellesProperties(KafkaConfigBuilder.of(properties).consumer().build())
             props[KafkaAvroDeserializerConfig.SPECIFIC_AVRO_READER_CONFIG] = false
             props[ConsumerConfig.VALUE_DESERIALIZER_CLASS_CONFIG] = StringDeserializer::class.java
 
