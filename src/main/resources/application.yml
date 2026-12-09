@@ -87,8 +87,8 @@ prosessering:
 
 DEPLOY_ENV: prod
 
-FAMILIE_INTEGRASJONER_API_URL: https://familie-integrasjoner.${DEPLOY_ENV}-fss-pub.nais.io
-FAMILIE_INTEGRASJONER_SCOPE: api://${DEPLOY_ENV}-fss.teamfamilie.familie-integrasjoner/.default
+FAMILIE_INTEGRASJONER_API_URL: http://familie-integrasjoner
+FAMILIE_INTEGRASJONER_SCOPE: api://${DEPLOY_ENV}-gcp.teamfamilie.familie-integrasjoner/.default
 
 PDL_URL: https://pdl-api.${DEPLOY_ENV}-fss-pub.nais.io/graphql
 PDL_SCOPE: api://${DEPLOY_ENV}-fss.pdl.pdl-api/.default
