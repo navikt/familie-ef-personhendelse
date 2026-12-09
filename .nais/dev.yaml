@@ -59,12 +59,12 @@ spec:
       rules:
         - application: familie-ef-sak
         - application: familie-ef-sak-lokal
+        - application: familie-integrasjoner
         - application: logging
           namespace: nais-system
       external:
         - host: kafka-schema-registry.nais-q.adeo.no
         - host: pdl-api.dev-fss-pub.nais.io
-        - host: familie-integrasjoner.dev-fss-pub.nais.io
         - host: ikomp-q2.dev-fss-pub.nais.io
   observability:
     logging:
