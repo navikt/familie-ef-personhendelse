@@ -29,15 +29,15 @@
         <sha1/>
         <changelist>-SNAPSHOT</changelist>
         <java.version>25</java.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <kafka-avro-serializer.version>8.4.1</kafka-avro-serializer.version>
         <avro.version>1.12.2</avro.version>
         <graphql-kotlin-spring-client.version>11.1.0</graphql-kotlin-spring-client.version>
         <graphql-kotlin-maven-plugin.version>11.1.0</graphql-kotlin-maven-plugin.version>
         <graphql-kotlin.version>3.5.0</graphql-kotlin.version>
         <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
-        <kontrakter.version>4.0_20261130085732_6191abd</kontrakter.version>
-        <eksterne-kontrakter.version.stonadsstatistikk.ks>2.0_20261130085845_99f5761</eksterne-kontrakter.version.stonadsstatistikk.ks>
+        <kontrakter.version>4.0_20261211105817_5536f25</kontrakter.version>
+        <eksterne-kontrakter.version.stonadsstatistikk.ks>2.0_20261207102740_62938e6</eksterne-kontrakter.version.stonadsstatistikk.ks>
         <felles.version>4.20261204101615_9511bdb</felles.version>
         <prosessering.version>2.20261102130928_50eba5f</prosessering.version>
         <wiremock.version>3.0.1</wiremock.version>
@@ -231,7 +231,7 @@
         <dependency>
             <groupId>no.nav.security</groupId>
             <artifactId>mock-oauth2-server</artifactId>
-            <version>7.0.2</version>
+            <version>8.0.1</version>
             <scope>test</scope>
         </dependency>
         <dependency>
