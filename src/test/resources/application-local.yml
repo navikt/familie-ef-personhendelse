@@ -31,7 +31,7 @@ rolle:
 prosessering.rolle: "928636f4-fd0d-4149-978e-a6fb68bb19de" # 0000-GA-STDAPPS
 
 
-FAMILIE_INTEGRASJONER_API_URL: https://familie-integrasjoner.dev-fss-pub.nais.io
+FAMILIE_INTEGRASJONER_API_URL: https://familie-integrasjoner-gcp.intern.dev.nav.no
 EF_SAK_URL: https://familie-ef-sak.dev.intern.nav.no
 
 AZURE_APP_WELL_KNOWN_URL: https://login.microsoftonline.com/navq.onmicrosoft.com/v2.0/.well-known/openid-configuration
